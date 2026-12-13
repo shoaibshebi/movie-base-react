@@ -1,8 +1,8 @@
 
 import React from 'react'
 import { Typography, Paper, Avatar, Button } from '@material-ui/core'
-import VerifiedUserOutlined from '@material-ui/icons/VerifiedUserOutlined'
-import withStyles from '@material-ui/core/styles/withStyles'
+import { VerifiedUserOutlined as VerifiedUserOutlined } from '@material-ui/icons'
+import { withStyles } from '@material-ui/core/styles'
 import { Link } from 'react-router-dom'
 // import firebase from '../firebase'
 
